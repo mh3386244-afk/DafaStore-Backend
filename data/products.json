@@ -1,0 +1,1036 @@
+[
+  {
+    "name": "Back-Print Crewneck Sweatshirt",
+    "description": "Sage green crewneck sweatshirt with a bold vintage-style back print. Soft brushed fleece on the inside, ribbed cuffs and hem.",
+    "price": "649.00",
+    "image_url": "/media/products/back-print-crewneck-sweatshirt.jpg",
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Green",
+        "code": "#008000"
+      },
+      {
+        "name": "Black",
+        "code": "#000000"
+      },
+      {
+        "name": "White",
+        "code": "#FFFFFF"
+      },
+      {
+        "name": "Red",
+        "code": "#FF0000"
+      },
+      {
+        "name": "Blue",
+        "code": "#0000FF"
+      },
+      {
+        "name": "Gray",
+        "code": "#808080"
+      },
+      {
+        "name": "Beige",
+        "code": "#F5F5DC"
+      },
+      {
+        "name": "Brown",
+        "code": "#8B4513"
+      }
+    ],
+    "stock_quantity": 120
+  },
+  {
+    "name": "Graffiti Crewneck Sweatshirt",
+    "description": "Black crewneck sweatshirt with a red graffiti-style chest print. Relaxed fit in a mid-weight cotton blend.",
+    "price": "599.00",
+    "image_url": "/media/products/graffiti-crewneck-sweatshirt.jpg",
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "code": "#000000"
+      },
+      {
+        "name": "White",
+        "code": "#FFFFFF"
+      },
+      {
+        "name": "Red",
+        "code": "#FF0000"
+      },
+      {
+        "name": "Blue",
+        "code": "#0000FF"
+      },
+      {
+        "name": "Gray",
+        "code": "#808080"
+      },
+      {
+        "name": "Beige",
+        "code": "#F5F5DC"
+      },
+      {
+        "name": "Brown",
+        "code": "#8B4513"
+      },
+      {
+        "name": "Green",
+        "code": "#008000"
+      }
+    ],
+    "stock_quantity": 110
+  },
+  {
+    "name": "Half-Zip Knit Polo",
+    "description": "Beige knitted polo with a half-zip collar and ribbed trims. A smart layer for smart-casual outfits.",
+    "price": "749.00",
+    "image_url": "/media/products/half-zip-knit-polo.jpg",
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Beige",
+        "code": "#F5F5DC"
+      },
+      {
+        "name": "Black",
+        "code": "#000000"
+      },
+      {
+        "name": "White",
+        "code": "#FFFFFF"
+      },
+      {
+        "name": "Red",
+        "code": "#FF0000"
+      },
+      {
+        "name": "Blue",
+        "code": "#0000FF"
+      },
+      {
+        "name": "Gray",
+        "code": "#808080"
+      },
+      {
+        "name": "Brown",
+        "code": "#8B4513"
+      },
+      {
+        "name": "Green",
+        "code": "#008000"
+      }
+    ],
+    "stock_quantity": 90
+  },
+  {
+    "name": "Contrast-Lining Hoodie",
+    "description": "Navy pullover hoodie with a soft grey contrast lining and white drawcords. Kangaroo pocket and ribbed cuffs.",
+    "price": "699.00",
+    "image_url": "/media/products/contrast-lining-hoodie.jpg",
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Blue",
+        "code": "#0000FF"
+      },
+      {
+        "name": "Black",
+        "code": "#000000"
+      },
+      {
+        "name": "White",
+        "code": "#FFFFFF"
+      },
+      {
+        "name": "Red",
+        "code": "#FF0000"
+      },
+      {
+        "name": "Gray",
+        "code": "#808080"
+      },
+      {
+        "name": "Beige",
+        "code": "#F5F5DC"
+      },
+      {
+        "name": "Brown",
+        "code": "#8B4513"
+      },
+      {
+        "name": "Green",
+        "code": "#008000"
+      }
+    ],
+    "stock_quantity": 130
+  },
+  {
+    "name": "Zip Track Jacket",
+    "description": "Off-white zip-through track jacket with black shoulder panels and printed sleeves. Stand collar and side pockets.",
+    "price": "899.00",
+    "image_url": "/media/products/zip-track-jacket.jpg",
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "White",
+        "code": "#FFFFFF"
+      },
+      {
+        "name": "Black",
+        "code": "#000000"
+      },
+      {
+        "name": "Red",
+        "code": "#FF0000"
+      },
+      {
+        "name": "Blue",
+        "code": "#0000FF"
+      },
+      {
+        "name": "Gray",
+        "code": "#808080"
+      },
+      {
+        "name": "Beige",
+        "code": "#F5F5DC"
+      },
+      {
+        "name": "Brown",
+        "code": "#8B4513"
+      },
+      {
+        "name": "Green",
+        "code": "#008000"
+      }
+    ],
+    "stock_quantity": 85
+  },
+  {
+    "name": "Everyday Hoodie",
+    "description": "Charcoal everyday hoodie with a small embroidered chest logo and metal-tipped drawcords. Relaxed fit.",
+    "price": "599.00",
+    "image_url": "/media/products/everyday-hoodie.jpg",
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Gray",
+        "code": "#808080"
+      },
+      {
+        "name": "Black",
+        "code": "#000000"
+      },
+      {
+        "name": "White",
+        "code": "#FFFFFF"
+      },
+      {
+        "name": "Red",
+        "code": "#FF0000"
+      },
+      {
+        "name": "Blue",
+        "code": "#0000FF"
+      },
+      {
+        "name": "Beige",
+        "code": "#F5F5DC"
+      },
+      {
+        "name": "Brown",
+        "code": "#8B4513"
+      },
+      {
+        "name": "Green",
+        "code": "#008000"
+      }
+    ],
+    "stock_quantity": 150
+  },
+  {
+    "name": "Classic Hoodie",
+    "description": "White classic pullover hoodie with a small laurel logo on the chest. Kangaroo pocket and adjustable drawstring hood.",
+    "price": "549.00",
+    "image_url": "/media/products/classic-white-hoodie.webp",
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "White",
+        "code": "#FFFFFF"
+      },
+      {
+        "name": "Black",
+        "code": "#000000"
+      },
+      {
+        "name": "Red",
+        "code": "#FF0000"
+      },
+      {
+        "name": "Blue",
+        "code": "#0000FF"
+      },
+      {
+        "name": "Gray",
+        "code": "#808080"
+      },
+      {
+        "name": "Beige",
+        "code": "#F5F5DC"
+      },
+      {
+        "name": "Brown",
+        "code": "#8B4513"
+      },
+      {
+        "name": "Green",
+        "code": "#008000"
+      }
+    ],
+    "stock_quantity": 140
+  },
+  {
+    "name": "Raglan Colour-Block Hoodie",
+    "description": "Grey raglan hoodie with black sleeves and hood. Colour-block style with a kangaroo pocket.",
+    "price": "649.00",
+    "image_url": "/media/products/raglan-colour-block-hoodie.webp",
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Gray",
+        "code": "#808080"
+      },
+      {
+        "name": "Black",
+        "code": "#000000"
+      },
+      {
+        "name": "White",
+        "code": "#FFFFFF"
+      },
+      {
+        "name": "Red",
+        "code": "#FF0000"
+      },
+      {
+        "name": "Blue",
+        "code": "#0000FF"
+      },
+      {
+        "name": "Beige",
+        "code": "#F5F5DC"
+      },
+      {
+        "name": "Brown",
+        "code": "#8B4513"
+      },
+      {
+        "name": "Green",
+        "code": "#008000"
+      }
+    ],
+    "stock_quantity": 125
+  },
+  {
+    "name": "Bomber Jacket",
+    "description": "Navy bomber jacket with white striped trims on the collar, cuffs and hem. Zip front and slanted welt pockets.",
+    "price": "1299.00",
+    "image_url": "/media/products/bomber-jacket.webp",
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Blue",
+        "code": "#0000FF"
+      },
+      {
+        "name": "Black",
+        "code": "#000000"
+      },
+      {
+        "name": "White",
+        "code": "#FFFFFF"
+      },
+      {
+        "name": "Red",
+        "code": "#FF0000"
+      },
+      {
+        "name": "Gray",
+        "code": "#808080"
+      },
+      {
+        "name": "Beige",
+        "code": "#F5F5DC"
+      },
+      {
+        "name": "Brown",
+        "code": "#8B4513"
+      },
+      {
+        "name": "Green",
+        "code": "#008000"
+      }
+    ],
+    "stock_quantity": 70
+  },
+  {
+    "name": "Sherpa Zip Hoodie",
+    "description": "Black sherpa fleece zip-up hoodie with a cosy hood and side pockets. Warm and soft for cold days.",
+    "price": "899.00",
+    "image_url": "/media/products/sherpa-zip-hoodie.webp",
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "code": "#000000"
+      },
+      {
+        "name": "White",
+        "code": "#FFFFFF"
+      },
+      {
+        "name": "Red",
+        "code": "#FF0000"
+      },
+      {
+        "name": "Blue",
+        "code": "#0000FF"
+      },
+      {
+        "name": "Gray",
+        "code": "#808080"
+      },
+      {
+        "name": "Beige",
+        "code": "#F5F5DC"
+      },
+      {
+        "name": "Brown",
+        "code": "#8B4513"
+      },
+      {
+        "name": "Green",
+        "code": "#008000"
+      }
+    ],
+    "stock_quantity": 95
+  },
+  {
+    "name": "Rain Jacket",
+    "description": "Black lightweight waterproof rain jacket with an adjustable hood and zip pockets. Packs easily into a bag.",
+    "price": "1199.00",
+    "image_url": "/media/products/rain-jacket.webp",
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "code": "#000000"
+      },
+      {
+        "name": "White",
+        "code": "#FFFFFF"
+      },
+      {
+        "name": "Red",
+        "code": "#FF0000"
+      },
+      {
+        "name": "Blue",
+        "code": "#0000FF"
+      },
+      {
+        "name": "Gray",
+        "code": "#808080"
+      },
+      {
+        "name": "Beige",
+        "code": "#F5F5DC"
+      },
+      {
+        "name": "Brown",
+        "code": "#8B4513"
+      },
+      {
+        "name": "Green",
+        "code": "#008000"
+      }
+    ],
+    "stock_quantity": 80
+  },
+  {
+    "name": "Oversized Zip Hoodie",
+    "description": "Light grey oversized zip hoodie with a dropped-shoulder fit and front pockets.",
+    "price": "699.00",
+    "image_url": "/media/products/oversized-zip-hoodie.webp",
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Gray",
+        "code": "#808080"
+      },
+      {
+        "name": "Black",
+        "code": "#000000"
+      },
+      {
+        "name": "White",
+        "code": "#FFFFFF"
+      },
+      {
+        "name": "Red",
+        "code": "#FF0000"
+      },
+      {
+        "name": "Blue",
+        "code": "#0000FF"
+      },
+      {
+        "name": "Beige",
+        "code": "#F5F5DC"
+      },
+      {
+        "name": "Brown",
+        "code": "#8B4513"
+      },
+      {
+        "name": "Green",
+        "code": "#008000"
+      }
+    ],
+    "stock_quantity": 135
+  },
+  {
+    "name": "Colour-Block Zip Hoodie",
+    "description": "Beige zip hoodie with a black contrast hood, cuffs and pocket trims. Ribbed hem for a clean fit.",
+    "price": "699.00",
+    "image_url": "/media/products/colour-block-zip-hoodie.webp",
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Beige",
+        "code": "#F5F5DC"
+      },
+      {
+        "name": "Black",
+        "code": "#000000"
+      },
+      {
+        "name": "White",
+        "code": "#FFFFFF"
+      },
+      {
+        "name": "Red",
+        "code": "#FF0000"
+      },
+      {
+        "name": "Blue",
+        "code": "#0000FF"
+      },
+      {
+        "name": "Gray",
+        "code": "#808080"
+      },
+      {
+        "name": "Brown",
+        "code": "#8B4513"
+      },
+      {
+        "name": "Green",
+        "code": "#008000"
+      }
+    ],
+    "stock_quantity": 115
+  },
+  {
+    "name": "Samurai Print Hoodie",
+    "description": "Brown hoodie with a samurai anime back print and green flame details. Heavyweight fabric with a front pocket.",
+    "price": "749.00",
+    "image_url": "/media/products/samurai-print-hoodie.jpg",
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Brown",
+        "code": "#8B4513"
+      },
+      {
+        "name": "Black",
+        "code": "#000000"
+      },
+      {
+        "name": "White",
+        "code": "#FFFFFF"
+      },
+      {
+        "name": "Red",
+        "code": "#FF0000"
+      },
+      {
+        "name": "Blue",
+        "code": "#0000FF"
+      },
+      {
+        "name": "Gray",
+        "code": "#808080"
+      },
+      {
+        "name": "Beige",
+        "code": "#F5F5DC"
+      },
+      {
+        "name": "Green",
+        "code": "#008000"
+      }
+    ],
+    "stock_quantity": 100
+  },
+  {
+    "name": "Street Graphic Hoodie",
+    "description": "Black hoodie with a small chest graphic and a printed sleeve logo. Comfortable everyday streetwear.",
+    "price": "649.00",
+    "image_url": "/media/products/street-graphic-hoodie.jpg",
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "code": "#000000"
+      },
+      {
+        "name": "White",
+        "code": "#FFFFFF"
+      },
+      {
+        "name": "Red",
+        "code": "#FF0000"
+      },
+      {
+        "name": "Blue",
+        "code": "#0000FF"
+      },
+      {
+        "name": "Gray",
+        "code": "#808080"
+      },
+      {
+        "name": "Beige",
+        "code": "#F5F5DC"
+      },
+      {
+        "name": "Brown",
+        "code": "#8B4513"
+      },
+      {
+        "name": "Green",
+        "code": "#008000"
+      }
+    ],
+    "stock_quantity": 140
+  },
+  {
+    "name": "Vintage Wash Hoodie",
+    "description": "Washed black hoodie with a vintage acid-wash finish and a kangaroo pocket. Each piece has its own shading.",
+    "price": "699.00",
+    "image_url": "/media/products/vintage-wash-hoodie.jpg",
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Gray",
+        "code": "#808080"
+      },
+      {
+        "name": "Black",
+        "code": "#000000"
+      },
+      {
+        "name": "White",
+        "code": "#FFFFFF"
+      },
+      {
+        "name": "Red",
+        "code": "#FF0000"
+      },
+      {
+        "name": "Blue",
+        "code": "#0000FF"
+      },
+      {
+        "name": "Beige",
+        "code": "#F5F5DC"
+      },
+      {
+        "name": "Brown",
+        "code": "#8B4513"
+      },
+      {
+        "name": "Green",
+        "code": "#008000"
+      }
+    ],
+    "stock_quantity": 90
+  },
+  {
+    "name": "Jungle Print Hoodie",
+    "description": "Black hoodie with a pink jungle anime print on the back and printed sleeves.",
+    "price": "749.00",
+    "image_url": "/media/products/jungle-print-hoodie.jpg",
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "code": "#000000"
+      },
+      {
+        "name": "White",
+        "code": "#FFFFFF"
+      },
+      {
+        "name": "Red",
+        "code": "#FF0000"
+      },
+      {
+        "name": "Blue",
+        "code": "#0000FF"
+      },
+      {
+        "name": "Gray",
+        "code": "#808080"
+      },
+      {
+        "name": "Beige",
+        "code": "#F5F5DC"
+      },
+      {
+        "name": "Brown",
+        "code": "#8B4513"
+      },
+      {
+        "name": "Green",
+        "code": "#008000"
+      }
+    ],
+    "stock_quantity": 105
+  },
+  {
+    "name": "Red Graffiti Hoodie",
+    "description": "Black hoodie with a red graffiti-style print on the chest and red stripes on the hood.",
+    "price": "699.00",
+    "image_url": "/media/products/red-graffiti-hoodie.jpg",
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Red",
+        "code": "#FF0000"
+      },
+      {
+        "name": "Black",
+        "code": "#000000"
+      },
+      {
+        "name": "White",
+        "code": "#FFFFFF"
+      },
+      {
+        "name": "Blue",
+        "code": "#0000FF"
+      },
+      {
+        "name": "Gray",
+        "code": "#808080"
+      },
+      {
+        "name": "Beige",
+        "code": "#F5F5DC"
+      },
+      {
+        "name": "Brown",
+        "code": "#8B4513"
+      },
+      {
+        "name": "Green",
+        "code": "#008000"
+      }
+    ],
+    "stock_quantity": 110
+  },
+  {
+    "name": "All-Over Print Hoodie",
+    "description": "Black hoodie covered with a white ornamental all-over print and orange lettering.",
+    "price": "799.00",
+    "image_url": "/media/products/all-over-print-hoodie.jpg",
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "code": "#000000"
+      },
+      {
+        "name": "White",
+        "code": "#FFFFFF"
+      },
+      {
+        "name": "Red",
+        "code": "#FF0000"
+      },
+      {
+        "name": "Blue",
+        "code": "#0000FF"
+      },
+      {
+        "name": "Gray",
+        "code": "#808080"
+      },
+      {
+        "name": "Beige",
+        "code": "#F5F5DC"
+      },
+      {
+        "name": "Brown",
+        "code": "#8B4513"
+      },
+      {
+        "name": "Green",
+        "code": "#008000"
+      }
+    ],
+    "stock_quantity": 75
+  },
+  {
+    "name": "Tour Print Hoodie",
+    "description": "Black hoodie with a tour line-up print on the back and white stripes on the sleeves.",
+    "price": "749.00",
+    "image_url": "/media/products/tour-print-hoodie.jpg",
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "code": "#000000"
+      },
+      {
+        "name": "White",
+        "code": "#FFFFFF"
+      },
+      {
+        "name": "Red",
+        "code": "#FF0000"
+      },
+      {
+        "name": "Blue",
+        "code": "#0000FF"
+      },
+      {
+        "name": "Gray",
+        "code": "#808080"
+      },
+      {
+        "name": "Beige",
+        "code": "#F5F5DC"
+      },
+      {
+        "name": "Brown",
+        "code": "#8B4513"
+      },
+      {
+        "name": "Green",
+        "code": "#008000"
+      }
+    ],
+    "stock_quantity": 95
+  },
+  {
+    "name": "Rap Legend Hoodie",
+    "description": "Black hoodie with a photo-grid rap legend print on the back.",
+    "price": "799.00",
+    "image_url": "/media/products/rap-legend-hoodie.jpg",
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "code": "#000000"
+      },
+      {
+        "name": "White",
+        "code": "#FFFFFF"
+      },
+      {
+        "name": "Red",
+        "code": "#FF0000"
+      },
+      {
+        "name": "Blue",
+        "code": "#0000FF"
+      },
+      {
+        "name": "Gray",
+        "code": "#808080"
+      },
+      {
+        "name": "Beige",
+        "code": "#F5F5DC"
+      },
+      {
+        "name": "Brown",
+        "code": "#8B4513"
+      },
+      {
+        "name": "Green",
+        "code": "#008000"
+      }
+    ],
+    "stock_quantity": 85
+  },
+  {
+    "name": "Cream Logo Hoodie",
+    "description": "Cream hoodie with a navy logo on the chest and a woven patch on the pocket.",
+    "price": "649.00",
+    "image_url": "/media/products/cream-logo-hoodie.jpg",
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Beige",
+        "code": "#F5F5DC"
+      },
+      {
+        "name": "Black",
+        "code": "#000000"
+      },
+      {
+        "name": "White",
+        "code": "#FFFFFF"
+      },
+      {
+        "name": "Red",
+        "code": "#FF0000"
+      },
+      {
+        "name": "Blue",
+        "code": "#0000FF"
+      },
+      {
+        "name": "Gray",
+        "code": "#808080"
+      },
+      {
+        "name": "Brown",
+        "code": "#8B4513"
+      },
+      {
+        "name": "Green",
+        "code": "#008000"
+      }
+    ],
+    "stock_quantity": 130
+  }
+]
