@@ -1,9 +1,14 @@
+
 from django.contrib.auth.password_validation import validate_password
 from django.core.validators import RegexValidator
 from rest_framework import serializers
 
 from .models import Cart, CartItem, Order, OrderItem, Product, User
-from .validators import validate_color_list, validate_image_reference, validate_variant_list
+from .validators import (
+    validate_color_list,
+    validate_image_reference,
+    validate_variant_list,
+)
 
 
 class RegisterSerializer(serializers.ModelSerializer):
@@ -13,20 +18,18 @@ class RegisterSerializer(serializers.ModelSerializer):
         validators=[validate_password],
     )
 
-    confirm_password = serializers.CharField(
-        write_only=True,
-    )
+    confirm_password = serializers.CharField(write_only=True)
 
     phone = serializers.CharField(
-    required=False,
-    allow_blank=True,
-    validators=[
-        RegexValidator(
-            regex=r"^[0-9]{11}$",
-            message="Phone number must be exactly 11 digits.",
-        )
-    ],
-)
+        required=False,
+        allow_blank=True,
+        validators=[
+            RegexValidator(
+                regex=r"^[0-9]{11}$",
+                message="Phone number must be exactly 11 digits.",
+            )
+        ],
+    )
 
     class Meta:
         model = User
@@ -74,9 +77,7 @@ class RegisterSerializer(serializers.ModelSerializer):
     def create(self, validated_data):
         validated_data.pop("confirm_password")
 
-        user = User.objects.create_user(
-            **validated_data
-        )
+        user = User.objects.create_user(**validated_data)
 
         return user
 
@@ -124,8 +125,6 @@ class ProductSerializer(serializers.ModelSerializer):
         request = self.context.get("request")
 
         if image_url.startswith("/") and request is not None:
-            # Project files are stored as paths; send a full link so that the
-            # frontend can show them from its own origin.
             data["image_url"] = request.build_absolute_uri(image_url)
 
         return data
@@ -134,13 +133,25 @@ class ProductSerializer(serializers.ModelSerializer):
 class CartItemSerializer(serializers.ModelSerializer):
     product_name = serializers.CharField(
         source="product.name",
-        read_only=True
+        read_only=True,
+    )
+
+    product_price = serializers.DecimalField(
+        source="product.price",
+        max_digits=12,
+        decimal_places=2,
+        read_only=True,
+    )
+
+    product_image_url = serializers.CharField(
+        source="product.image_url",
+        read_only=True,
     )
 
     subtotal = serializers.DecimalField(
         max_digits=12,
         decimal_places=2,
-        read_only=True
+        read_only=True,
     )
 
     class Meta:
@@ -149,6 +160,8 @@ class CartItemSerializer(serializers.ModelSerializer):
             "id",
             "product",
             "product_name",
+            "product_price",
+            "product_image_url",
             "quantity",
             "size",
             "color",
@@ -158,28 +171,34 @@ class CartItemSerializer(serializers.ModelSerializer):
 
 class CartSerializer(serializers.ModelSerializer):
     items = CartItemSerializer(many=True, read_only=True)
+
     total_price = serializers.DecimalField(
         max_digits=12,
         decimal_places=2,
-        read_only=True
+        read_only=True,
     )
 
     class Meta:
         model = Cart
-        fields = ["id", "items", "total_price", "created_at"]
+        fields = [
+            "id",
+            "items",
+            "total_price",
+            "created_at",
+        ]
 
 
 class OrderItemSerializer(serializers.ModelSerializer):
     product_name = serializers.CharField(
         source="product.name",
-        read_only=True
+        read_only=True,
     )
 
     subtotal = serializers.DecimalField(
-    max_digits=12,
-    decimal_places=2,
-    read_only=True,
-)
+        max_digits=12,
+        decimal_places=2,
+        read_only=True,
+    )
 
     class Meta:
         model = OrderItem
@@ -191,7 +210,7 @@ class OrderItemSerializer(serializers.ModelSerializer):
             "size",
             "color",
             "unit_price",
-            "subtotal"
+            "subtotal",
         ]
 
 
